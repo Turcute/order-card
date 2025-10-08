@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-color {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #E0E8FF;
+  height: 1000px;
+}
+
+.card {
+  background-color: white;
+  width: 450px;
+  height: 632px;
+  border-radius: 16px;
+}
+
+.card-content img {
+  border-radius: 16px 16px 0px 0px;
+  margin-bottom: 56px;
+}
+
+h1 {
+  font-family: "Red Hat Display";
+  font-weight: 900;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+p {
+  color: #717FA6;
+  font-family: "Red Hat Display";
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  text-align: center;
+  margin-bottom: 58px;
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+button {
+  box-shadow: 0 20px 20px rgba(56, 42, 225, 0.1903);
+  width: 354px;
+  height: 54px;
+  border-radius: 11px;
+  color: white;
+  background-color: #382AE1;
+  cursor: pointer;
+  border: none;
+  font-family: "Red Hat Display";
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  margin-bottom: 23px;
+}
+
+span {
+  font-family: "Red Hat Display";
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #717FA6;
+}
+
+a{
+  text-decoration: none;
+}
